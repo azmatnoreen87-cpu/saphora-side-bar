@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopora - Wishlist</title>
+    <link href="/src/style.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="bg-blue-300 font-sans">
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b border-gray-200 shadow-sm">
+        <!-- Top Navbar -->
+        <div class="h-16 px-6 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center">
+                <img src="./public/shopra.webp"
+                    alt="Shopora Logo"
+                    class="w-32 h-auto object-contain">
+            </div>
+
+            <!-- Search -->
+            <div class="hidden md:flex items-center w-[370px] h-10
+                        border border-gray-300 rounded-full px-4 bg-white
+                        transition-all duration-300
+                        focus-within:border-blue-700
+                        focus-within:ring-4
+                        focus-within:ring-blue-100">
+
+                <i class="fa-solid fa-magnifying-glass text-gray-400 text-sm"></i>
+
+                <input type="text"
+                    placeholder="Search product"
+                    class="ml-3 w-full outline-none text-sm text-gray-700
+                           placeholder:text-gray-400">
+            </div>
+
+            <!-- Right Menu -->
+            <div class="hidden lg:flex items-center gap-7 text-sm text-gray-700">
+
+                <div class="flex items-center gap-2 cursor-pointer
+                            hover:text-blue-700 transition duration-300">
+                    <i class="fa-solid fa-mobile-screen text-orange-500"></i>
+                    <span>Download App</span>
+                </div>
+
+                <div class="flex items-center gap-2 cursor-pointer
+                            hover:text-blue-700 transition duration-300">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <span>Become Supplier</span>
+                </div>
+
+                <div class="flex items-center gap-2 cursor-pointer
+                            hover:text-blue-700 transition duration-300">
+                    <i class="fa-regular fa-heart"></i>
+                    <span>Wishlist</span>
+                </div>
+
+                <div class="flex items-center gap-2 cursor-pointer
+                            hover:text-blue-700 transition duration-300">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>Cart</span>
+                </div>
+
+                <div class="flex items-center gap-2 cursor-pointer
+                            hover:text-blue-700 transition duration-300">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Account</span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Categories -->
+        <div class="flex items-center justify-between gap-7 px-6 py-3 text-sm text-gray-700
+                    overflow-x-auto border-t border-gray-200">
+
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Home</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">All</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Market</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">ETVits</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Women Western</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Men</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Kids</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Home & Kitchen</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Beauty & Health</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Jewellery & Accessories</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Bags & Footwear</span>
+            <span class="whitespace-nowrap cursor-pointer hover:text-blue-700 transition duration-300">Electronics</span>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN -->
+    <div class="flex min-h-[calc(100vh-105px)]">
+
+        <!-- SIDEBAR -->
+        <aside class="w-[260px] bg-[#14529b] text-white min-h-screen">
+            <div class="p-5">
+                <!-- Dashboard -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-solid fa-house w-[18px] text-center"></i>
+                    <span>Dashboard</span>
+
+                </div>
+
+
+                <!-- ORDERS -->
+                <div class="flex items-center justify-between px-[14px]
+                            pt-[18px] pb-2 text-xs text-blue-100">
+
+                    <span>ORDERS</span>
+                    <i class="fa-solid fa-chevron-up text-[10px]"></i>
+
+                </div>
+
+
+                <!-- Orders -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-solid fa-bag-shopping w-[18px] text-center"></i>
+                    <span>Orders & Returns</span>
+
+                </div>
+
+
+                <!-- Shared Catalog -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-solid fa-share-nodes w-[18px] text-center"></i>
+                    <span>My Shared Catalogs</span>
+
+                </div>
+
+
+                <!-- Wishlist -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            bg-white text-[#14529b] shadow-sm">
+
+                    <i class="fa-regular fa-heart w-[18px] text-center"></i>
+                    <span>My Wishlist</span>
+
+                </div>
+
+
+                <!-- ACCOUNT -->
+                <div class="flex items-center justify-between px-[14px]
+                            pt-[20px] pb-2 text-xs text-blue-100 tracking-wide">
+
+                    <span>ACCOUNT</span>
+                    <i class="fa-solid fa-chevron-up text-[10px]"></i>
+
+                </div>
+
+
+                <!-- Profile -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-regular fa-user w-[18px] text-center"></i>
+                    <span>Profile</span>
+
+                </div>
+
+
+                <!-- Address -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-solid fa-location-dot w-[18px] text-center"></i>
+                    <span>Manage Addresses</span>
+
+                </div>
+
+
+                <!-- Store -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-solid fa-store w-[18px] text-center"></i>
+                    <span>Store Details</span>
+
+                </div>
+
+
+                <!-- Payments -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-regular fa-credit-card w-[18px] text-center"></i>
+                    <span>Payments</span>
+
+                </div>
+
+
+                <!-- Wallet -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-solid fa-wallet w-[18px] text-center"></i>
+                    <span>Wallet</span>
+
+                </div>
+
+
+                <!-- CREDITS -->
+                <div class="flex items-center justify-between px-[14px]
+                            pt-[20px] pb-2 text-xs text-blue-100 tracking-wide">
+
+                    <span>CREDITS</span>
+                    <i class="fa-solid fa-chevron-up text-[10px]"></i>
+
+                </div>
+
+
+                <!-- Coupons -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-solid fa-ticket w-[18px] text-center"></i>
+                    <span>Coupons</span>
+
+                </div>
+
+
+                <!-- Rewards -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-regular fa-star w-[18px] text-center"></i>
+                    <span>Rewards</span>
+
+                </div>
+
+
+                <!-- Gifts -->
+                <div class="flex items-center gap-[13px] px-[14px] py-3 mb-1
+                            rounded-lg text-sm cursor-pointer
+                            transition-all duration-300
+                            hover:bg-white/15 hover:translate-x-1">
+
+                    <i class="fa-solid fa-gift w-[18px] text-center"></i>
+                    <span>Gifts</span>
+
+                </div>
+
+
+                <!-- User -->
+                <div class="border-t border-white/20 mt-5 pt-5">
+
+                    <div class="flex items-center gap-3">
+
+                        <img src="./public/mine.avif"
+                            alt="User"
+                            class="w-10 h-10 rounded-full object-cover
+                                   border-2 border-white/40">
+
+                        <div>
+                            <h4 class="font-semibold text-sm">
+                                Noreen Azmat
+                            </h4>
+
+                            <p class="text-xs text-blue-100">
+                                +92 330-6488622
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- CONTENT -->
+        <main class="flex-1 min-w-0 p-6">
+
+            <!-- Heading -->
+            <div class="flex flex-col md:flex-row md:items-center
+                        justify-between gap-4 mb-7">
+
+                <div>
+                    <h1 class="text-3xl font-bold text-gray-800">
+                        My Wishlist
+                    </h1>
+
+                    <p class="text-gray-500 text-sm mt-1">
+                        Your favorite products
+                    </p>
+                </div>
+
+
+                <!-- Search -->
+                <div class="flex items-center w-full md:w-[280px] h-10
+                            bg-white border border-gray-300 rounded-full px-4">
+
+                    <i class="fa-solid fa-magnifying-glass
+                              text-gray-400 text-sm"></i>
+
+                    <input type="text"
+                        placeholder="Search product name"
+                        class="ml-3 w-full outline-none text-sm">
+
+                </div>
+
+            </div>
+            <!-- CARDS -->
+            <div class="grid grid-cols-5 gap-5">
+                <!-- CARD 1 -->
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+                        <img src="./public/snea.jpg"
+                            alt="Sneakers"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       text-gray-700
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            TDK Sneakers
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            1 types of shoes available
+                        </p>
+
+                        <h3 class="text-lg font-bold text-gray-800 mt-2">
+                            ₹675.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                72%
+                            </span>
+
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                 <!-- CARD 2 --> 
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl"> 
+
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+
+                        <img src="./public/t.shirts.jpg"
+                            alt="T-Shirt"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            Premium T-Shirt
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            Cotton shirt available
+                        </p>
+
+                        <h3 class="text-lg font-bold mt-2">
+                            ₹850.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                85%
+                            </span>
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 3 -->
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+
+                        <img src="./public/perfumes.jpg"
+                            alt="Perfume"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            Dior Perfume
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            Premium perfume available
+                        </p>
+
+                        <h3 class="text-lg font-bold mt-2">
+                            ₹1,200.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                90%
+                            </span>
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 4 -->
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+
+                        <img src="./public/beauty.jpg"
+                            alt="Beauty"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            Beauty Cream
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            Beauty product available
+                        </p>
+
+                        <h3 class="text-lg font-bold mt-2">
+                            ₹950.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                82%
+                            </span>
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 5 -->
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+
+                        <img src="./public/mist.jpg"
+                            alt="Perfume"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            body mist
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            1 types of perfume available
+                        </p>
+
+                        <h3 class="text-lg font-bold mt-2">
+                            ₹675.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                72%
+                            </span>
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 6 -->
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+
+                        <img src="./public/glasses.jpg"
+                            alt="Shoes"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            Glasses
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            1 types of shoes available
+                        </p>
+
+                        <h3 class="text-lg font-bold mt-2">
+                            ₹1,500.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                88%
+                            </span>
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 7 -->
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+
+                        <img src="./public/dress.jpg"
+                            alt="Fashion"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            Fashion Dress
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            Latest fashion available
+                        </p>
+
+                        <h3 class="text-lg font-bold mt-2">
+                            ₹2,000.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                92%
+                            </span>
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 8 -->
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+
+                        <img src="./public/bag.jpg"
+                            alt="bag"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            Haul Bag
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            I have a bright and colorful bag.
+                        </p>
+
+                        <h3 class="text-lg font-bold mt-2">
+                            ₹78.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                80%
+                            </span>
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 9 -->
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+
+                        <img src="./public/cosmetic.jpg"
+                            alt="Cosmetic"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            Cosmetic Product
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            Cosmetic product available
+                        </p>
+
+                        <h3 class="text-lg font-bold mt-2">
+                            ₹90.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                86%
+                            </span>
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 10 -->
+                <div class="group bg-white rounded-lg overflow-hidden shadow-sm
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="relative h-[180px] overflow-hidden bg-gray-100">
+
+                        <img src="./public/serum.jpg"
+                            alt="Cosmetics"
+                            class="w-full h-full object-cover
+                                   transition-transform duration-500
+                                   group-hover:scale-110">
+
+                        <button class="absolute top-3 right-3 w-9 h-9
+                                       rounded-full bg-white shadow-md
+                                       flex items-center justify-center
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:text-white hover:scale-110">
+
+                            <i class="fa-regular fa-bookmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="p-4">
+
+                        <h3 class="font-semibold text-gray-800">
+                            Serum
+                        </h3>
+
+                        <p class="text-gray-500 text-xs mt-1">
+                            Beauty product available
+                        </p>
+
+                        <h3 class="text-lg font-bold mt-2">
+                            ₹99.00
+                        </h3>
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="text-yellow-500 text-sm">
+                                ★★★★★
+                            </span>
+
+                            <span class="text-gray-500 text-xs">
+                                84%
+                            </span>
+                        </div>
+
+                        <button class="w-full mt-3 py-2 border border-gray-800
+                                       rounded-md text-sm font-medium
+                                       transition-all duration-300
+                                       hover:bg-[#14529b]
+                                       hover:border-[#14529b]
+                                       hover:text-white hover:shadow-lg
+                                       hover:-translate-y-0.5">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
